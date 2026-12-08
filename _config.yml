@@ -132,6 +132,15 @@ exclude:
   - LICENSE
   - README.md
   - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .bundle
+  - .sass-cache
+  - .wrangler
+  - wrangler.jsonc
+  - .ruby-version
 
 collections:
   pages:
